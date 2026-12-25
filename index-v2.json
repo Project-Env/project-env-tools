@@ -3494,6 +3494,19 @@
         "amd64": "https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-linux-amd64.zip",
         "aarch64": "https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-linux-aarch64.zip"
       }
+    },
+    "1.1.0": {
+      "macos": {
+        "amd64": "https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-darwin-amd64.zip",
+        "aarch64": "https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-darwin-aarch64.zip"
+      },
+      "windows": {
+        "amd64": "https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-windows-amd64.zip"
+      },
+      "linux": {
+        "amd64": "https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-linux-amd64.zip",
+        "aarch64": "https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-linux-aarch64.zip"
+      }
     }
   },
   "nodeVersions": {
@@ -12726,6 +12739,11 @@
       "macos": "https://github.com/clojure/brew-install/releases/download/1.12.8.1686/clojure-tools-1.12.8.1686.tar.gz",
       "windows": "https://github.com/clojure/brew-install/releases/download/1.12.8.1686/clojure-tools.zip",
       "linux": "https://github.com/clojure/brew-install/releases/download/1.12.8.1686/clojure-tools-1.12.8.1686.tar.gz"
+    },
+    "1.12.8.1691": {
+      "macos": "https://github.com/clojure/brew-install/releases/download/1.12.8.1691/clojure-tools-1.12.8.1691.tar.gz",
+      "windows": "https://github.com/clojure/brew-install/releases/download/1.12.8.1691/clojure-tools.zip",
+      "linux": "https://github.com/clojure/brew-install/releases/download/1.12.8.1691/clojure-tools-1.12.8.1691.tar.gz"
     }
   }
 }
