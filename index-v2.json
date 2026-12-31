@@ -12744,6 +12744,11 @@
       "macos": "https://github.com/clojure/brew-install/releases/download/1.12.8.1691/clojure-tools-1.12.8.1691.tar.gz",
       "windows": "https://github.com/clojure/brew-install/releases/download/1.12.8.1691/clojure-tools.zip",
       "linux": "https://github.com/clojure/brew-install/releases/download/1.12.8.1691/clojure-tools-1.12.8.1691.tar.gz"
+    },
+    "1.12.8.1698": {
+      "macos": "https://github.com/clojure/brew-install/releases/download/1.12.8.1698/clojure-tools-1.12.8.1698.tar.gz",
+      "windows": "https://github.com/clojure/brew-install/releases/download/1.12.8.1698/clojure-tools.zip",
+      "linux": "https://github.com/clojure/brew-install/releases/download/1.12.8.1698/clojure-tools-1.12.8.1698.tar.gz"
     }
   }
 }
